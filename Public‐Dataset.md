@@ -30,6 +30,11 @@ There are currently two data sources:
 | **`temp_waste`**   | Temperature of exhaust air discharged outside after passing through the exchanger. |
 | **`temp_ambient`** | Ambient outdoor temperature measured by a reference sensor (usually on the facade). |
 
+| data_key           | Description                                    |
+|--------------------|------------------------------------------------|
+| **`temp_indoor`**   | Temperature measured indoors (room sensor).     |
+| **`humidity_indoor`** | Relative indoor humidity (room sensor, in %). |
+
 ## source and location
 - **VZT data `Atrea`**: always aggregated for the whole section (building block) of SM2.  
   Locations: `sm2_01`, `sm2_02`, `sm2_03`, `sm2_04`, `sm2_05`, `sm2_06`, `sm2_07`, `sm2_08`, `sm2_09`
