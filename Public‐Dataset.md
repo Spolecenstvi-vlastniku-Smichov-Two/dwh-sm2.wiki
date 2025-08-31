@@ -11,7 +11,7 @@ Columns:
 - `data_key` – metric name (e.g. `temp_indoor`)
 - `data_value` – numeric value
 
-## Data Sources and Metrics
+## source and data_key
 There are currently two data sources:
 
 1. **VZT data = Atrea**  
@@ -30,7 +30,7 @@ There are currently two data sources:
 | **temp_waste**   | Temperature of exhaust air discharged outside after passing through the exchanger. |
 | **temp_ambient** | Ambient outdoor temperature measured by a reference sensor (usually on the facade). |
 
-## Data Source and Location
+## source and location
 - **VZT data (Atrea)**: always aggregated for the whole section (building block) of SM2.  
   Locations: `sm2_01`, `sm2_02`, `sm2_03`, `sm2_04`, `sm2_05`, `sm2_06`, `sm2_07`, `sm2_08`, `sm2_09`
 
@@ -44,7 +44,7 @@ There are currently two data sources:
   `1PP-S1`, `1PP-S5`, `1PP-S9`,  
   `1NP-S1`, `1NP-S2`, `1NP-S3`, `1NP-S4`, `1NP-S5`, `1NP-S6`, `1NP-S7`, `1NP-S8`, `1NP-S9`
 
-## Data Value and Unit of Measure
+## data_value and Unit of Measure
 - **Temperature** (`temp_*`) is always in **°C**  
 - **Humidity** (`humidity_*`) is always in **%**
 
