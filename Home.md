@@ -1,7 +1,7 @@
 # SM2 Public Dataset
 
-- [sm2_public_dataset.parquet.gz](https://drive.google.com/file/d/1d63xnMfv4FU57Cx_1bxfMiqDChP--Hrd/view?usp=drive_link)
-- [sm2_public_dataset.csv](https://drive.google.com/file/d/1FVo-pERBMlVw47_uisiKfgfE1a8asoG6/view?usp=drive_link)
+- [sm2_public_dataset.parquet](https://drive.google.com/file/d/1gLPWgUGtRb371Gpv5O8t5j95lthNjELg/view?usp=drive_link)
+- [sm2_public_dataset.csv.gz](https://drive.google.com/file/d/1eLOAOZ13--EKE63GZhmerjmY9zkeJcyd/view?usp=drive_link)
 
 ## Why this repository exists
 
