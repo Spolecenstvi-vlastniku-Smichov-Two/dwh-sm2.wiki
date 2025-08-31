@@ -14,10 +14,10 @@ Columns:
 ## source and data_key
 There are currently two data sources:
 
-1. **VZT data = Atrea**  
+1. **VZT data = `Atrea`**  
    - Metrics: `temp_indoor`, `temp_fresh`, `temp_waste`, `temp_intake`, `temp_ambient`
 
-2. **Indoor data = ThermoPro**  
+2. **Indoor data = `ThermoPro`**  
    - Metrics: `temp_indoor`, `humidity_indoor`
 
 ### VZT (Atrea) data_key mapping
