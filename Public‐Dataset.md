@@ -32,7 +32,7 @@ There are currently two data sources:
 
 ## Data Source and Location
 - **VZT data (Atrea)**: always aggregated for the whole section (building block) of SM2.  
-  Locations: `SM2_01`, `SM2_02`, `SM2_03`, `SM2_04`, `SM2_05`, `SM2_06`, `SM2_07`, `SM2_08`, `SM2_09`
+  Locations: `sm2_01`, `sm2_02`, `sm2_03`, `sm2_04`, `sm2_05`, `sm2_06`, `sm2_07`, `sm2_08`, `sm2_09`
 
 - **Indoor data (ThermoPro)**: collected per floor and section.  
   - `NP` = above ground (nadzemní podlaží)  
