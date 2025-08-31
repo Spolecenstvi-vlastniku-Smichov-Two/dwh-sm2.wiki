@@ -2,22 +2,6 @@
 
 - [sm2_public_dataset.parquet](https://drive.google.com/file/d/1gLPWgUGtRb371Gpv5O8t5j95lthNjELg/view?usp=drive_link)
 - [sm2_public_dataset.csv.gz](https://drive.google.com/file/d/1eLOAOZ13--EKE63GZhmerjmY9zkeJcyd/view?usp=drive_link)
-
-## Why this repository exists
-
-Smíchov City is one of the largest urban development projects in modern Prague.  
-SM2 is the very first residential block built within this project, designed by well-known Czech architectural studios.  
-Despite the promising vision, the reality of living in SM2 revealed a **serious overheating problem**:  
-- From April to November, indoor air temperatures often exceed 25°C.  
-- During summer (July–September) daily averages stay between 28–30°C, with peaks above 30°C.  
-- Around 180 apartments (2nd–5th floors) became practically uninhabitable in hot periods.  
-
-This repository was created because owners and tenants of SM2 decided to rely on **data-driven decision making** in negotiations with the developer and facility manager.   By collecting and publishing sensor data, they aim to:  
-1. Document the extent of overheating.  
-2. Provide transparent evidence for technical audits.  
-3. Enable collaboration with experts and students.  
-4. Show future architects and developers what mistakes to avoid.
-
 ---
 # SM2 Public Dataset & Repository
 
@@ -42,3 +26,20 @@ This repository and dataset exist to support *data‑driven decision making* in 
 
 Blog: [horkovsm2.blogspot.com](https://horkovsm2.blogspot.com/)  
 GitHub repo: [dwh-sm2](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2)
+---
+## Why this repository exists
+
+Smíchov City is one of the largest urban development projects in modern Prague.  
+SM2 is the very first residential block built within this project, designed by well-known Czech architectural studios.  
+Despite the promising vision, the reality of living in SM2 revealed a **serious overheating problem**:  
+- From April to November, indoor air temperatures often exceed 25°C.  
+- During summer (July–September) daily averages stay between 28–30°C, with peaks above 30°C.  
+- Around 180 apartments (2nd–5th floors) became practically uninhabitable in hot periods.  
+
+This repository was created because owners and tenants of SM2 decided to rely on **data-driven decision making** in negotiations with the developer and facility manager.   By collecting and publishing sensor data, they aim to:  
+1. Document the extent of overheating.  
+2. Provide transparent evidence for technical audits.  
+3. Enable collaboration with experts and students.  
+4. Show future architects and developers what mistakes to avoid.
+
+
