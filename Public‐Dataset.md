@@ -30,6 +30,8 @@ There are currently two data sources:
 | **`temp_waste`**   | Temperature of exhaust air discharged outside after passing through the exchanger. |
 | **`temp_ambient`** | Ambient outdoor temperature measured by a reference sensor (usually on the facade). |
 
+### Indoor (ThermoPro) data_key mapping
+
 | data_key           | Description                                    |
 |--------------------|------------------------------------------------|
 | **`temp_indoor`**   | Temperature measured indoors (room sensor).     |
