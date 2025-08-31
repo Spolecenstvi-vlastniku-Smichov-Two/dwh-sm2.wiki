@@ -9,9 +9,9 @@ SM2 is both a **living laboratory** and a **warning case**:
 an architecturally acclaimed project undermined by poor thermal comfort.
 
 ## How to help?
-- Analyze data & publish findings (share via repo Issues/PRs)
-- Use dataset in coursework, theses, or research
-- Suggest improvements to pipeline & schema
+- Analyze available data and publish findings 
+- Use the dataset in coursework, theses, or independent research
+- Suggest practical ideas for solving the SM2 overheating issue
 
 ---
 
