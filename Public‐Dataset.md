@@ -24,11 +24,11 @@ There are currently two data sources:
 
 | data_key        | Description                                                                 |
 |-----------------|-----------------------------------------------------------------------------|
-| **temp_intake**  | Temperature of outdoor air at the intake (before entering the unit).        |
-| **temp_fresh**   | Temperature of fresh supply air delivered to the apartments (after exchanger/heater). |
-| **temp_indoor**  | Temperature of indoor air extracted from the apartments into the unit.      |
-| **temp_waste**   | Temperature of exhaust air discharged outside after passing through the exchanger. |
-| **temp_ambient** | Ambient outdoor temperature measured by a reference sensor (usually on the facade). |
+| **`temp_intake`**  | Temperature of outdoor air at the intake (before entering the unit).        |
+| **`temp_fresh`**   | Temperature of fresh supply air delivered to the apartments (after exchanger/heater). |
+| **`temp_indoor`**  | Temperature of indoor air extracted from the apartments into the unit.      |
+| **`temp_waste`**   | Temperature of exhaust air discharged outside after passing through the exchanger. |
+| **`temp_ambient`** | Ambient outdoor temperature measured by a reference sensor (usually on the facade). |
 
 ## source and location
 - **VZT data (Atrea)**: always aggregated for the whole section (building block) of SM2.  
