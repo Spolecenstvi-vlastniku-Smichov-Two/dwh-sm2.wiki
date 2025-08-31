@@ -18,4 +18,4 @@ an architecturally acclaimed project undermined by poor thermal comfort.
 Together we can document SM2 transparently and prevent similar design mistakes in future developments.
 
 ## Contact us!
-kk@svj-sm2.cz
+horko@svj-sm2.cz
