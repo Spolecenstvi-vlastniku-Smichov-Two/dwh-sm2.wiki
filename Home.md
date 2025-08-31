@@ -12,8 +12,7 @@ Despite the promising vision, the reality of living in SM2 revealed a **serious 
 - During summer (July–September) daily averages stay between 28–30°C, with peaks above 30°C.  
 - Around 180 apartments (2nd–5th floors) became practically uninhabitable in hot periods.  
 
-This repository was created because owners and tenants of SM2 decided to rely on **data-driven decision making** in negotiations with the developer and facility manager.  
-By collecting and publishing sensor data, they aim to:  
+This repository was created because owners and tenants of SM2 decided to rely on **data-driven decision making** in negotiations with the developer and facility manager.   By collecting and publishing sensor data, they aim to:  
 1. Document the extent of overheating.  
 2. Provide transparent evidence for technical audits.  
 3. Enable collaboration with experts and students.  
