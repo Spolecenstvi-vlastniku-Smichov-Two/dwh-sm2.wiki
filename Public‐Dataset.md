@@ -31,10 +31,10 @@ There are currently two data sources:
 | **`temp_ambient`** | Ambient outdoor temperature measured by a reference sensor (usually on the facade). |
 
 ## source and location
-- **VZT data (Atrea)**: always aggregated for the whole section (building block) of SM2.  
+- **VZT data `Atrea`**: always aggregated for the whole section (building block) of SM2.  
   Locations: `sm2_01`, `sm2_02`, `sm2_03`, `sm2_04`, `sm2_05`, `sm2_06`, `sm2_07`, `sm2_08`, `sm2_09`
 
-- **Indoor data (ThermoPro)**: collected per floor and section.  
+- **Indoor data `ThermoPro`**: collected per floor and section.  
   - `NP` = above ground (nadzemní podlaží)  
   - `PP` = underground (podzemní podlaží)  
   Location codes are concatenation of floor and section.  
