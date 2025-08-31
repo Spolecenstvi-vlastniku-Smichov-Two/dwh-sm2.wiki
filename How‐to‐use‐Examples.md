@@ -1,10 +1,11 @@
 ## Python (Colab / local Pandas)
 
+# --- Colab-ready starter: download, quick profile, trends, plot ---
 ```python
-# --- Colab-ready starter: download, quick profile
 import gdown
 import pandas as pd
 import matplotlib.pyplot as plt
+```
 
 # Google Drive ID for the Parquet file
 file_id = "1gLPWgUGtRb371Gpv5O8t5j95lthNjELg"
@@ -22,3 +23,38 @@ print("Shape:", df.shape)
 print(df.info())
 df["time"] = pd.to_datetime(df["time"], utc=True)
 print("Time range:", df["time"].min(), "→", df["time"].max())
+
+# Distinct metrics
+print("\nDistinct data_key:")
+print(df["data_key"].unique())
+
+# Combo overview
+agg_table = (
+    df.groupby(["location", "source", "data_key"])
+      .size()
+      .reset_index(name="rows")
+      .sort_values("rows", ascending=False)
+)
+print("\nTop 20 combinations by row count:")
+print(agg_table.head(20))
+
+# Monthly trend by data_key
+df["month"] = df["time"].dt.to_period("M")
+trend_table = (
+    df.groupby(["month", "data_key"])
+      .size()
+      .reset_index(name="rows")
+      .pivot(index="month", columns="data_key", values="rows")
+      .fillna(0)
+      .sort_index()
+)
+print("\nMonthly distribution by data_key:")
+print(trend_table.head(12))
+
+# Plot
+trend_table.plot(kind="line", figsize=(12,6))
+plt.title("Number of records per data_key over time")
+plt.ylabel("Row count")
+plt.xlabel("Month")
+plt.legend(title="data_key")
+plt.show()
