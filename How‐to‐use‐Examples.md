@@ -1,6 +1,16 @@
 ## Google Colab / Jupyter Notebook
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/data_demography.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/data_demography.ipynb)
+
+```python
+# Optional (for local Jupyter): install deps
+# In Colab není potřeba.
+try:
+    import gdown, pyarrow  # noqa
+except Exception:
+    import sys, subprocess
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "gdown", "pandas", "matplotlib", "pyarrow", "fastparquet"])
+```
 
 ```python
 import gdown
