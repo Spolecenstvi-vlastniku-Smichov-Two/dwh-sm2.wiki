@@ -35,8 +35,8 @@ This repository and dataset exist to support *data‑driven decision making* in 
 ## Structure
 - [Data Flow](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/wiki/Data%E2%80%90Flow) – pipeline from raw sensors to public dataset  
 - [Public Dataset](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/wiki/Public%E2%80%90Dataset) – schema & downloads  
-- [Examples](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/wiki/Data%E2%80%90Flow/Examples) – how to use the dataset  
-- [Call for Collaboration](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/wiki/Data%E2%80%90Flow/Call-for-Collaboration) – open invitation to experts  
+- [Examples](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/wiki/How%E2%80%90to%E2%80%90use%E2%80%90Examples) – how to use the dataset  
+- [Call for Collaboration](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/wiki/Call%E2%80%90for%E2%80%90Collaboration) – open invitation to experts  
 
 Blog: [horkovsm2.blogspot.com](https://horkovsm2.blogspot.com/)  
 GitHub repo: [dwh-sm2](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2)
