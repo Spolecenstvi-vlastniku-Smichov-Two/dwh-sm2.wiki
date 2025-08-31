@@ -8,30 +8,32 @@ flowchart TD
 subgraph inputs["Data sources"]
   A1["VZT data (Atrea)"]
   A2["Indoor data (ThermoPro)"]
-  A3["Mapping seeds"]
+  A3["Mapping seeds (DBT + public)"]
 end
 
 subgraph wf1["Workflow: refresh.yml"]
   R1["indoor_merge_all_sensors.sh"]
-  R2["gdrive/all_sensors_merged.csv"]
+  R2["DBT transform (uses mapping seeds)"]
+  R3["gdrive/all_sensors_merged.csv"]
 end
 
 A1 --> R1
 A2 --> R1
 R1 --> R2
+A3 --> R2
+R2 --> R3
 
 subgraph wf2["Workflow: influx_import_workflow.yml"]
   P1["prepare_annotated_csv.py"]
   P2["months_to_process.json"]
   P3["check_and_import_previous_exports.py"]
-  P4["InfluxDB"]
+  P4["InfluxDB (local)"]
   P5["influx write"]
   P6["export_raw_by_month.py"]
   P7["export_aggregated_to_csv.py"]
 end
 
-R2 --> P1
-A3 --> P1
+R3 --> P1
 P1 --> P2
 P2 --> P3
 P3 --> P4
@@ -41,7 +43,7 @@ P4 --> P6
 P4 --> P7
 
 subgraph wf3["Workflow: publish_public_dataset.yml"]
-  U1["build_public_dataset.py"]
+  U1["build_public_dataset.py (uses mapping seeds)"]
   U2["sm2_public_dataset.csv.gz"]
   U3["sm2_public_dataset.parquet.gz"]
   U4["README.md"]
@@ -60,7 +62,7 @@ U6 -.-> U4
 subgraph publish["Publish"]
   G1["Google Drive: Influx (raw)"]
   G2["Google Drive: Normalized (aggregated)"]
-  G3["Google Drive: Public"]
+  G3["Google Drive: Public dataset"]
 end
 
 P6 --> G1
