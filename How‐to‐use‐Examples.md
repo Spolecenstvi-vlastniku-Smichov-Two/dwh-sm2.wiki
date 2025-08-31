@@ -5,7 +5,7 @@
 
 ```python
 # Optional (for local Jupyter): install deps
-# In Colab není potřeba.
+# In Colab not needed.
 try:
     import gdown, pyarrow  # noqa
 except Exception:
