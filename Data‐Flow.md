@@ -8,12 +8,12 @@ flowchart TD
 subgraph inputs["Data sources"]
   A1["VZT data (Atrea)"]
   A2["Indoor data (ThermoPro)"]
-  A3["Mapping seeds (DBT + public)"]
+  A3["Mapping seeds (CSV)"]
 end
 
 subgraph wf1["Workflow: refresh.yml"]
   R1["indoor_merge_all_sensors.sh"]
-  R2["DBT transform (uses mapping seeds)"]
+  R2["DBT transform (uses seeds)"]
   R3["gdrive/all_sensors_merged.csv"]
 end
 
@@ -24,7 +24,7 @@ A3 --> R2
 R2 --> R3
 
 subgraph wf2["Workflow: influx_import_workflow.yml"]
-  P1["prepare_annotated_csv.py"]
+  P1["prepare_annotated_csv.py (uses seeds)"]
   P2["months_to_process.json"]
   P3["check_and_import_previous_exports.py"]
   P4["InfluxDB (local)"]
@@ -34,6 +34,7 @@ subgraph wf2["Workflow: influx_import_workflow.yml"]
 end
 
 R3 --> P1
+A3 --> P1
 P1 --> P2
 P2 --> P3
 P3 --> P4
@@ -43,7 +44,7 @@ P4 --> P6
 P4 --> P7
 
 subgraph wf3["Workflow: publish_public_dataset.yml"]
-  U1["build_public_dataset.py (uses mapping seeds)"]
+  U1["build_public_dataset.py (uses seeds)"]
   U2["sm2_public_dataset.csv.gz"]
   U3["sm2_public_dataset.parquet.gz"]
   U4["README.md"]
@@ -72,7 +73,6 @@ U3 --> G3
 U4 --> G3
 U5 --> G3
 U6 --> G3
-
 
 ```
 
