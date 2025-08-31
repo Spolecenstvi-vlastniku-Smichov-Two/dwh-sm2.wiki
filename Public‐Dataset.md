@@ -1,5 +1,3 @@
-# Public Dataset
-
 ## Files
 - `sm2_public_dataset.parquet.gz` (optimized for analytics)  
 - `sm2_public_dataset.csv` (CSV for universal use)
