@@ -1,6 +1,9 @@
 # Data Flow
 
-The SM2 data pipeline ingests measurements from multiple sources, normalizes them in **InfluxDB**, and publishes aggregated monthly data.
+The SM2 data pipeline ingests measurements from multiple sources, integrates them using DBT with DuckDB database, normalizes data in **InfluxDB**, and publishes aggregated monthly data as a parquet file. Workflows are orchestrated in GitHub Actions (`refresh.yml`, `influx_import_workflow.yml`, `publish_public_dataset.yml`).  
+
+
+There is also [DBT docs generated](https://spolecenstvi-vlastniku-smichov-two.github.io/dwh-sm2/)
 
 ```mermaid
 flowchart TD
@@ -76,7 +79,3 @@ U6 --> G3
 
 ```
 
-Workflows are orchestrated in GitHub Actions (`influx_import_workflow.yml` and `publish_public_dataset.yml`).  
-InfluxDB is used as a **temporary engine** for normalization & aggregation, not as long‑term storage.
-
-There is also [DBT docs generated](https://spolecenstvi-vlastniku-smichov-two.github.io/dwh-sm2/)
