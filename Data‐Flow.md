@@ -6,9 +6,9 @@ The SM2 data pipeline ingests measurements from multiple sources, normalizes the
 flowchart LR
   %% =========== INPUTS ===========
   subgraph inputs[Data sources]
-    A1[Google Drive: VZT Model]
-    A2[Google Drive: Indoor Model]
-    A3[CSV sensors ThermoPro / Atrea]
+    A1[VZT data (Atrea)]
+    A2[Indoor data (ThermoPro)]
+    A3[Mapping seeds]
   end
 
   %% =========== WORKFLOW 1: refresh.yml ===========
@@ -19,7 +19,6 @@ flowchart LR
 
   A1 --> R1
   A2 --> R1
-  A3 --> R1
   R1 --> R2
 
   %% =========== WORKFLOW 2: influx_import_workflow.yml ===========
@@ -34,6 +33,7 @@ flowchart LR
   end
 
   R2 --> P1
+  A3 --> P1
   P1 --> P2
   P2 --> P3
   P3 --> P4
@@ -44,35 +44,36 @@ flowchart LR
 
   %% =========== WORKFLOW 3: publish_public_dataset.yml ===========
   subgraph wf3[Workflow: publish_public_dataset.yml]
-    U1[seeds/location_map.csv]
-    U2[build_public_dataset.py]
-    U3[public_dataset.csv.gz]
-    U4[public_dataset.parquet.gz]
-    U5[README.md]
-    U6[schema.json]
-    U7[LICENSE CC BY 4.0]
+    U1[build_public_dataset.py]
+    U2[public_dataset.csv.gz]
+    U3[public_dataset.parquet.gz]
+    U4[README.md]
+    U5[schema.json]
+    U6[LICENSE CC BY 4.0]
   end
 
-  P7 --> U2
+  P7 --> U1
+  A3 --> U1
   U1 --> U2
-  U2 --> U3
-  U2 --> U4
-  U2 --> U5
-  U2 --> U6
-  U7 -. copied .-> U5
+  U1 --> U3
+  U1 --> U4
+  U1 --> U5
+  U6 -. copied .-> U4
 
   %% =========== PUBLISH ===========
   subgraph publish[Publish]
-    G1[Google Drive: Normalized]
-    G2[Google Drive: Public]
+    G1[Google Drive: Influx (raw)]
+    G2[Google Drive: Normalized (aggregated)]
+    G3[Google Drive: Public]
   end
 
-  P7 --> G1
-  U3 --> G2
-  U4 --> G2
-  U5 --> G2
-  U6 --> G2
-  U7 --> G2
+  P6 --> G1
+  P7 --> G2
+  U2 --> G3
+  U3 --> G3
+  U4 --> G3
+  U5 --> G3
+  U6 --> G3
 
 ```
 
