@@ -2,6 +2,12 @@
 - [sm2_public_dataset.parquet](https://drive.google.com/file/d/1gLPWgUGtRb371Gpv5O8t5j95lthNjELg/view?usp=drive_link)
 - [sm2_public_dataset.csv.gz](https://drive.google.com/file/d/1eLOAOZ13--EKE63GZhmerjmY9zkeJcyd/view?usp=drive_link)
 
+## Description
+There are two data sources so far:
+- exported VZT data (Atrea)
+* > 
+- exported Indoor data (ThermoPro)
+
 ## Schema
 Columns:
 - `time` – UTC ISO timestamp (hourly)
