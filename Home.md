@@ -33,7 +33,7 @@ This repository and dataset exist to support *data‑driven decision making* in 
 - Use data as objective evidence in negotiations and technical proposals.  
 
 ## Structure
-- [Data Flow](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/wiki/Data%E2%80%90Flow/Data-Flow) – pipeline from raw sensors to public dataset  
+- [Data Flow](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/wiki/Data%E2%80%90Flow) – pipeline from raw sensors to public dataset  
 - [Public Dataset](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/wiki/Data%E2%80%90Flow/Public-Dataset) – schema & downloads  
 - [Examples](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/wiki/Data%E2%80%90Flow/Examples) – how to use the dataset  
 - [Call for Collaboration](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/wiki/Data%E2%80%90Flow/Call-for-Collaboration) – open invitation to experts  
