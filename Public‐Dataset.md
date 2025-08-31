@@ -4,9 +4,17 @@
 
 ## Description
 There are two data sources so far:
-- exported VZT data (Atrea)
-* > 
-- exported Indoor data (ThermoPro)
+- exported VZT data (Atrea): temp_indoor, temp_fresh, temp_waste, temp_intake, temp_ambient     
+- exported Indoor data (ThermoPro): temp_indoor, humidity_indoor 
+
+| VZT(Atrea) data_key         | Description                                                                 |
+|----------------|-----------------------------------------------------------------------------|
+| **temp_intake**  | Temperature of outdoor air at the intake (before entering the unit).         |
+| **temp_fresh**   | Temperature of fresh supply air delivered to the apartments (after exchanger/heater). |
+| **temp_indoor**  | Temperature of indoor air extracted from the apartments into the unit.       |
+| **temp_waste**   | Temperature of exhaust air discharged outside after passing through the exchanger. |
+| **temp_ambient** | Ambient outdoor temperature measured by a reference sensor (usually on the facade). |
+
 
 ## Schema
 Columns:
