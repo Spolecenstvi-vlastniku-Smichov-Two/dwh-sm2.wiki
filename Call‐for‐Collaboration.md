@@ -1,4 +1,4 @@
-We invite experts, students, and researchers to use the **SM2 public dataset** for:
+We invite experts, students, and researchers to use the **SM2 live public dataset** for:
 
 - Identifying overheating causes in SM2
 - Testing mitigation strategies (ventilation, shading, central cooling)
