@@ -2,7 +2,16 @@
 - [sm2_public_dataset.parquet](https://drive.google.com/file/d/1gLPWgUGtRb371Gpv5O8t5j95lthNjELg/view?usp=drive_link)
 - [sm2_public_dataset.csv.gz](https://drive.google.com/file/d/1eLOAOZ13--EKE63GZhmerjmY9zkeJcyd/view?usp=drive_link)
 
-## Description
+## Schema
+Columns:
+- `time` – UTC ISO timestamp (hourly)
+- `location` – normalized (e.g. `1PP-S1`, `5NP-S9`)
+- `source` – original source (ThermoPro, Atrea, …)
+- `measurement` – additive / nonadditive
+- `data_key` – metric name (e.g. temp_indoor)
+- `data_value` – numeric value
+
+## Data Source and Data key
 There are two data sources so far:
 - Exported VZT data (Atrea): temp_indoor, temp_fresh, temp_waste, temp_intake, temp_ambient     
 - Exported Indoor data (ThermoPro): temp_indoor, humidity_indoor 
@@ -15,15 +24,7 @@ There are two data sources so far:
 | **temp_waste**   | Temperature of exhaust air discharged outside after passing through the exchanger. |
 | **temp_ambient** | Ambient outdoor temperature measured by a reference sensor (usually on the facade). |
 
-
-## Schema
-Columns:
-- `time` – UTC ISO timestamp (hourly)
-- `location` – normalized (e.g. `1PP-S1`, `5NP-S9`)
-- `source` – original source (ThermoPro, Atrea, …)
-- `measurement` – additive / nonadditive
-- `data_key` – metric name (e.g. temp_indoor)
-- `data_value` – numeric value
+## Data Source and Location
 
 ## Refresh Policy
 - Updated weekly or on demand (manual GitHub workflow).  
