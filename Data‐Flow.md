@@ -4,16 +4,16 @@ The SM2 data pipeline ingests measurements from multiple sources, normalizes the
 
 ```mermaid
 flowchart LR
-  %% =========== VSTUPY ===========
+  %% =========== INPUTS ===========
   subgraph inputs[Data sources]
-    A1[Google Drive: Vzduchotechnika/Model]
-    A2[Google Drive: Indoor/Model]
-    A3[Další CSV (ThermoPro, Atrea)]
+    A1[Google Drive: VZT Model]
+    A2[Google Drive: Indoor Model]
+    A3[CSV sensors ThermoPro / Atrea]
   end
 
   %% =========== WORKFLOW 1: refresh.yml ===========
   subgraph wf1[Workflow: refresh.yml]
-    R1[indoor_merge_all_sensors.sh\nsloučení senzoru]
+    R1[indoor_merge_all_sensors.sh]
     R2[gdrive/all_sensors_merged.csv]
   end
 
@@ -24,16 +24,15 @@ flowchart LR
 
   %% =========== WORKFLOW 2: influx_import_workflow.yml ===========
   subgraph wf2[Workflow: influx_import_workflow.yml]
-    P1[prepare_annotated_csv.py\nvytvoří nonadditive_combined.annotated.csv]
-    P2[months_to_process.json\n(plovoucí časový rámec)]
-    P3[check_and_import_previous_exports.py\nimport starých monthly annotated CSV]
-    P4[[InfluxDB 2.x (service)]]
-    P5[influx write\nzápis annotated CSV]
-    P6[export_raw_by_month.py\nexport raw po měsících\nnonadditive_YYYY-MM.annotated.csv\nadditive_YYYY-MM.annotated.csv]
-    P7[export_aggregated_to_csv.py\naggregateWindow 1h\nnonadditive_YYYY-MM.hourly.csv\nadditive_YYYY-MM.hourly.csv]
+    P1[prepare_annotated_csv.py]
+    P2[months_to_process.json]
+    P3[check_and_import_previous_exports.py]
+    P4[(InfluxDB)]
+    P5[influx write]
+    P6[export_raw_by_month.py]
+    P7[export_aggregated_to_csv.py]
   end
 
-  %% vstupy/mezivýstupy do wf2
   R2 --> P1
   P1 --> P2
   P2 --> P3
@@ -46,27 +45,26 @@ flowchart LR
   %% =========== WORKFLOW 3: publish_public_dataset.yml ===========
   subgraph wf3[Workflow: publish_public_dataset.yml]
     U1[seeds/location_map.csv]
-    U2[build_public_dataset.py\nsloučení měsíčních hourly CSV]
-    U3[public/sm2_public_dataset.csv.gz]
-    U4[public/sm2_public_dataset.parquet.gz]
-    U5[public/README.md]
-    U6[public/schema.json]
-    U7[LICENSE (CC BY 4.0)]
+    U2[build_public_dataset.py]
+    U3[public_dataset.csv.gz]
+    U4[public_dataset.parquet.gz]
+    U5[README.md]
+    U6[schema.json]
+    U7[LICENSE CC BY 4.0]
   end
 
-  %% vazby z wf2 do wf3
   P7 --> U2
   U1 --> U2
   U2 --> U3
   U2 --> U4
   U2 --> U5
   U2 --> U6
-  U7 -. kopírováno .-> U5
+  U7 -. copied .-> U5
 
   %% =========== PUBLISH ===========
-  subgraph publish[Publikace]
-    G1[Upload na Google Drive\nsm2drive:Normalized\n(měsíční hourly CSV)]
-    G2[Upload na Google Drive\nsm2drive:Public\n(dataset + metadata)]
+  subgraph publish[Publish]
+    G1[Google Drive: Normalized]
+    G2[Google Drive: Public]
   end
 
   P7 --> G1
