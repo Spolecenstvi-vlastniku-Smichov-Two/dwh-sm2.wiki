@@ -1,13 +1,12 @@
 ## Python (Colab / local Pandas)
 
-# --- Colab-ready starter: download, quick profile, trends, plot ---
 ```python
 import gdown
 import pandas as pd
 import matplotlib.pyplot as plt
-```
 
 # Google Drive ID for the Parquet file
+
 file_id = "1gLPWgUGtRb371Gpv5O8t5j95lthNjELg"
 url = f"https://drive.google.com/uc?id={file_id}"
 output = "sm2_public_dataset.parquet"
@@ -58,3 +57,4 @@ plt.ylabel("Row count")
 plt.xlabel("Month")
 plt.legend(title="data_key")
 plt.show()
+```
