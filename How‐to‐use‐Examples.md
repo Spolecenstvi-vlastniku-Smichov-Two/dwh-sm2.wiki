@@ -1,4 +1,6 @@
-## Google Colab/Jupyter notebook
+## Google Colab / Jupyter Notebook
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/blob/main/examples/sm2_example.ipynb)
 
 ```python
 import gdown
@@ -6,7 +8,6 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Google Drive ID for the Parquet file
-
 file_id = "1gLPWgUGtRb371Gpv5O8t5j95lthNjELg"
 url = f"https://drive.google.com/uc?id={file_id}"
 output = "sm2_public_dataset.parquet"
@@ -57,4 +58,3 @@ plt.ylabel("Row count")
 plt.xlabel("Month")
 plt.legend(title="data_key")
 plt.show()
-```
