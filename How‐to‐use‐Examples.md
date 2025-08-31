@@ -1,21 +1,24 @@
-## Python (Pandas)
+## Python (Colab / local Pandas)
+
 ```python
+# --- Colab-ready starter: download, quick profile, trends, plot ---
+import gdown
 import pandas as pd
-df = pd.read_parquet("sm2_public_dataset.parquet.gz")
-print(df.head())
-```
+import matplotlib.pyplot as plt
 
-## DuckDB / SQL
-```sql
-SELECT location, AVG(data_value)
-FROM 'sm2_public_dataset.parquet.gz'
-WHERE data_key = 'temp_indoor'
-GROUP BY location;
-```
+# Google Drive ID for the Parquet file
+file_id = "1gLPWgUGtRb371Gpv5O8t5j95lthNjELg"
+url = f"https://drive.google.com/uc?id={file_id}"
+output = "sm2_public_dataset.parquet"
 
-## R
-```r
-library(arrow)
-df <- read_parquet("sm2_public_dataset.parquet.gz")
-summary(df)
-```
+# Download
+gdown.download(url, output, quiet=False)
+
+# Load
+df = pd.read_parquet(output)
+
+# Types & basic info
+print("Shape:", df.shape)
+print(df.info())
+df["time"] = pd.to_datetime(df["time"], utc=True)
+print("Time range:", df["time"].min(), "→", df["time"].max())
