@@ -1,6 +1,6 @@
 ## Files
-- `sm2_public_dataset.parquet.gz` (optimized for analytics)  
-- `sm2_public_dataset.csv` (CSV for universal use)
+- [sm2_public_dataset.parquet.gz](https://drive.google.com/file/d/1d63xnMfv4FU57Cx_1bxfMiqDChP--Hrd/view?usp=drive_link)
+- [sm2_public_dataset.csv](https://drive.google.com/file/d/1FVo-pERBMlVw47_uisiKfgfE1a8asoG6/view?usp=drive_link)
 
 ## Schema
 Columns:
