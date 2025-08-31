@@ -4,8 +4,8 @@
 
 ## Description
 There are two data sources so far:
-- exported VZT data (Atrea): temp_indoor, temp_fresh, temp_waste, temp_intake, temp_ambient     
-- exported Indoor data (ThermoPro): temp_indoor, humidity_indoor 
+- Exported VZT data (Atrea): temp_indoor, temp_fresh, temp_waste, temp_intake, temp_ambient     
+- Exported Indoor data (ThermoPro): temp_indoor, humidity_indoor 
 
 | VZT(Atrea) data_key         | Description                                                                 |
 |----------------|-----------------------------------------------------------------------------|
