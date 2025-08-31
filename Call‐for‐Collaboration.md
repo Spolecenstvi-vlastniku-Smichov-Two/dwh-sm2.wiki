@@ -1,0 +1,18 @@
+We invite experts, students, and researchers to use the **SM2 public dataset** for:
+
+- Identifying overheating causes in SM2
+- Testing mitigation strategies (ventilation, shading, central cooling)
+- Comparative building performance research
+
+## Why?
+SM2 is both a **living laboratory** and a **warning case**:  
+an architecturally acclaimed project undermined by poor thermal comfort.
+
+## How to help?
+- Analyze data & publish findings (share via repo Issues/PRs)
+- Use dataset in coursework, theses, or research
+- Suggest improvements to pipeline & schema
+
+---
+
+Together we can document SM2 transparently and prevent similar design mistakes in future developments.
