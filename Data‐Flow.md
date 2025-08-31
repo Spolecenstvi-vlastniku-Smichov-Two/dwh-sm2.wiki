@@ -16,7 +16,7 @@ subgraph inputs["Data sources"]
   A3["Mapping seeds (CSV)"]
 end
 
-subgraph wf1["Workflow: refresh.yml"]
+subgraph wf1["Refresh"]
   R1["indoor_merge_all_sensors.sh"]
   R2["DBT transform (uses seeds)"]
   R3["gdrive/all_sensors_merged.csv"]
@@ -28,7 +28,7 @@ R1 --> R2
 A3 --> R2
 R2 --> R3
 
-subgraph wf2["Workflow: influx_import_workflow.yml"]
+subgraph wf2["Influx_import_workflow"]
   P1["prepare_annotated_csv.py (uses seeds)"]
   P2["months_to_process.json"]
   P3["check_and_import_previous_exports.py"]
@@ -48,7 +48,7 @@ P5 --> P4
 P4 --> P6
 P4 --> P7
 
-subgraph wf3["Workflow: publish_public_dataset.yml"]
+subgraph wf3["Publish_public_dataset"]
   U1["build_public_dataset.py (uses seeds)"]
   U2["sm2_public_dataset.csv.gz"]
   U3["sm2_public_dataset.parquet.gz"]
