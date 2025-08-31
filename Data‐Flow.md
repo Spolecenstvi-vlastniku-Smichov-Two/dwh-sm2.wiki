@@ -2,6 +2,8 @@
 
 The SM2 data pipeline ingests measurements from multiple sources, integrates them using **DBT** with **DuckDB** database, normalizes data in **InfluxDB**, and publishes aggregated hourly data as a **parquet** file. Workflows are orchestrated in GitHub Actions (`refresh.yml`, `influx_import_workflow.yml`, `publish_public_dataset.yml`).  
 
+This is a live dataset. Data is being updated on a weekly (ThermoPro) or monthly (Atrea) basis. 
+
 
 There is also [DBT docs generated](https://spolecenstvi-vlastniku-smichov-two.github.io/dwh-sm2/)
 
