@@ -3,7 +3,7 @@
 The SM2 data pipeline ingests measurements from multiple sources, normalizes them in **InfluxDB**, and publishes aggregated monthly data.
 
 ```mermaid
-flowchart LR
+flowchart TD
 
 subgraph inputs["Data sources"]
   A1["VZT data (Atrea)"]
