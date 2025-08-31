@@ -46,7 +46,6 @@ flowchart TB
   I --> K
   K --> L
   L --> N
-
 ```
 
 Workflows are orchestrated in GitHub Actions (`influx_import_workflow.yml` and `publish_public_dataset.yml`).  
