@@ -1,5 +1,8 @@
 # SM2 Public Dataset
 
+- [sm2_public_dataset.parquet.gz](https://drive.google.com/file/d/1d63xnMfv4FU57Cx_1bxfMiqDChP--Hrd/view?usp=drive_link)
+- [sm2_public_dataset.csv](https://drive.google.com/file/d/1FVo-pERBMlVw47_uisiKfgfE1a8asoG6/view?usp=drive_link)
+
 ## Why this repository exists
 
 Smíchov City is one of the largest urban development projects in modern Prague.  
