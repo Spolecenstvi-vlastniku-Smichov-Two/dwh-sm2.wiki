@@ -1,6 +1,6 @@
 ## Google Colab / Jupyter Notebook
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/blob/main/examples/sm2_example.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)][(https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/dwh-sm2/blob/main/examples/sm2_example.ipynb](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/data_demography.ipynb)
 
 ```python
 import gdown
