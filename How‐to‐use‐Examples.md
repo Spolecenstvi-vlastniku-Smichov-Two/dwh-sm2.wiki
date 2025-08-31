@@ -1,7 +1,7 @@
 ## Python (Colab / local Pandas)
 
 ```python
-# --- Colab-ready starter: download, quick profile, trends, plot ---
+# --- Colab-ready starter: download, quick profile
 import gdown
 import pandas as pd
 import matplotlib.pyplot as plt
