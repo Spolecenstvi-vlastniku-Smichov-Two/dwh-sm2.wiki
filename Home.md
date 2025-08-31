@@ -11,7 +11,7 @@ This repository and dataset exist to support *data‑driven decision making* in 
 ## Motivation
 - SM2 (part of Smíchov City, developer Sekyra Group) suffers from extreme overheating in summer months.  
 - Residents face 28–30 °C daily indoor averages from July to September.  
-- Attempts to negotiate corrective measures with the developer are blocked by voting power.
+- The developer is not yet willing to acknowledge overheating of SM2 as a defect.
 
 ## Goals
 - Collect sensor & operational data into reproducible workflows.  
