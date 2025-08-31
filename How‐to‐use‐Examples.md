@@ -1,4 +1,4 @@
-## Python (Colab / local Pandas)
+## Google Colab/Jupyter notebook
 
 ```python
 import gdown
