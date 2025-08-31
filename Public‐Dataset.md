@@ -27,7 +27,7 @@ There are two data sources so far:
 ## Data Source and Location
 
 ## Data value and Unit of Measure
-Temperature (temp_*) is always in °C. Humidity (humidity_*) is always in %.
+Temperature (temp_) is always in °C. Humidity (humidity_) is always in %.
 
 ## Refresh Policy
 - Updated weekly or on demand (manual GitHub workflow).  
