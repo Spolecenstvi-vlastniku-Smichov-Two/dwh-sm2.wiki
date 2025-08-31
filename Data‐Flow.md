@@ -6,28 +6,28 @@ The SM2 data pipeline ingests measurements from multiple sources, normalizes the
 flowchart TB
   %% ========== SOURCES ==========
   subgraph GDrive[Google Drive sources]
-    A[Vzduchotechnika/Model/*.csv]
-    B[Indoor/Model/*.csv]
-    M[seeds/mapping_sources.csv]
+    A["Vzduchotechnika/Model/*.csv"]
+    B["Indoor/Model/*.csv"]
+    M["seeds/mapping_sources.csv"]
   end
 
   %% ========== INGEST & RAW (GitHub Actions) ==========
   subgraph GH[GitHub Actions: influx_import_workflow]
-    C[prepare_annotated_csv.py → nonadditive_combined.annotated.csv]
-    D[check_and_import_previous_exports.py<br/>(months_to_process.json)]
-    E[rclone copy<br/>previous raw monthly exports]
-    F[influx write → bucket: sensor_data]
-    G[export_raw_by_month.py → nonadditive_YYYY-MM.annotated.csv]
-    H[Influx aggregateWindow 1h<br/>(mean for nonadditive, sum for additive)]
-    I[export_aggregated_to_csv.py →<br/>nonadditive_YYYY-MM.hourly.csv<br/>additive_YYYY-MM.hourly.csv]
-    J[rclone upload → Drive (Influx/, Normalized/)]
+    C["prepare_annotated_csv.py\n→ nonadditive_combined.annotated.csv"]
+    D["check_and_import_previous_exports.py\nmonths_to_process.json"]
+    E["rclone copy\nprevious raw monthly exports"]
+    F["influx write → sensor_data"]
+    G["export_raw_by_month.py\n→ nonadditive_YYYY-MM.annotated.csv"]
+    H["Influx aggregateWindow 1h\nmean (nonadditive), sum (additive)"]
+    I["export_aggregated_to_csv.py\n→ nonadditive_YYYY-MM.hourly.csv\n→ additive_YYYY-MM.hourly.csv"]
+    J["rclone upload → Drive\nInflux/ a Normalized/"]
   end
 
   %% ========== PUBLISH (weekly/manual) ==========
   subgraph Pub[Publish weekly: publish_public_dataset]
-    K[download monthly hourly CSVs]
-    L[build_public_dataset.py:<br/>location mapping, merge months,<br/>CSV+Parquet, README, schema.json, LICENSE]
-    N[rclone upload → Drive/Public]
+    K["download monthly hourly CSVs"]
+    L["build_public_dataset.py\nlocation mapping, merge months,\nCSV + Parquet, README, schema.json, LICENSE"]
+    N["rclone upload → Drive/Public"]
   end
 
   %% ========== EDGES ==========
@@ -46,6 +46,7 @@ flowchart TB
   I --> K
   K --> L
   L --> N
+
 ```
 
 Workflows are orchestrated in GitHub Actions (`influx_import_workflow.yml` and `publish_public_dataset.yml`).  
