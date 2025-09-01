@@ -12,6 +12,7 @@ This repository and dataset exist to support *data‑driven decision making* in 
 - SM2 (part of Smíchov City, developer Sekyra Group) suffers from extreme overheating in summer months.  
 - Residents face 28–30 °C daily indoor averages from July to September.  
 - The developer is not yet willing to acknowledge overheating of SM2 as a defect.
+- Residents are not allowed to install AC split systems to cool overheated apartments.
 - The apartment owners are exploring possible solutions and welcome all constructive ideas.
 
 ## Goals
