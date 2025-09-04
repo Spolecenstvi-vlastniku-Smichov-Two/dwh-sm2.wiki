@@ -1,5 +1,5 @@
 ## Google Colab / Jupyter Notebook
-### Connect the public dataset 
+### Connect the public dataset and load it into pandas data frame
 ```python
 import gdown
 import pandas as pd
