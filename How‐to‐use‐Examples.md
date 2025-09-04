@@ -1,5 +1,7 @@
 ## Google Colab / Jupyter Notebook
 The simplest way to run Jupyter Notebooks is using Google Colab. You can use it with a free version of Gmail with personal Google Workspace tools by simply creating a personal Gmail account at [mail.google.com](https://mail.google.com/)
+
+If you are familiar with Jupyter notebooks or Google Colab, this is how to connect to our public dataset:
 ```python
 import gdown
 import pandas as pd
