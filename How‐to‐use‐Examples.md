@@ -17,7 +17,7 @@ gdown.download(url, output, quiet=False)
 df = pd.read_parquet(output)
 ```
 
-## SM2 notebooks
+## SM2 Example notebooks
 
 | Notebook | View on GitHub | Open in Colab | Download .ipynb |
 |---|---|---|---|
