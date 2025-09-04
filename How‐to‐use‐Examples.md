@@ -18,3 +18,5 @@ df = pd.read_parquet(output)
 ```
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_public_dataset_demo.ipynb)
+
+[Show code In Github](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_public_dataset_demo.ipynb)
