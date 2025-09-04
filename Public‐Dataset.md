@@ -58,6 +58,11 @@ There are currently two data sources:
 ## Refresh Policy
 - Updated **weekly** or **on demand** (manual GitHub workflow).  
 - Dataset always contains the **latest merged version** with full history.
+- Atrea data - history from November 2023
+- ThermoPro data - sensors installed during summer 2025
+
+## Raw Source Data
+- Archive of raw source data available in a [public Google Drive folder](https://drive.google.com/drive/folders/1X38-7byP8QlO4EYF1VG31uhuIeTiZpgD?usp=sharing)
 
 ## Citation
 If you use this dataset, please cite:  
