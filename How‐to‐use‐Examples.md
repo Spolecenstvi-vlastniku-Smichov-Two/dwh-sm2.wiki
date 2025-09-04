@@ -23,7 +23,7 @@ Below are curated notebooks grouped by topic. Click **View** to see the code on 
 
 ## Data demography
 
-| Notebook (what it shows) | View | run in Colab | Download .ipynb |
+| Notebook (what it shows) | View on GitHub | Run in Colab | Download .ipynb |
 |---|---|---|---|
 | **Data Demography Template**<br/>Coverage by source/key/location, time spans, sampling density, basic distributions. | [View](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_data_demography_template.ipynb) | [Colab](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_data_demography_template.ipynb) | [Download](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/releases/download/latest-notebooks/SM2_data_demography_template.ipynb) |
 | **ThermoPro: Top Sensors Boxplots**<br/>Selects sensors with the most data; temperature distributions by location. | [View](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_ThermoPro_top_sensors_boxplots.ipynb) | [Colab](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_ThermoPro_top_sensors_boxplots.ipynb) | [Download](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/releases/download/latest-notebooks/SM2_ThermoPro_top_sensors_boxplots.ipynb) |
@@ -31,7 +31,7 @@ Below are curated notebooks grouped by topic. Click **View** to see the code on 
 
 ## Summer overheating & profiles (Atrea-focused)
 
-| Notebook (what it shows) | View | Colab | Download |
+| Notebook (what it shows) | View on GitHub | Run in Colab | Download .ipynb |
 |---|---|---|---|
 | **Overheating in Flats (2024 vs 2025)**<br/>Days above comfort thresholds; comparisons across sections and years. | [View](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_overheating_Atrea_2024_2025.ipynb) | [Colab](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_overheating_Atrea_2024_2025.ipynb) | [Download](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/releases/download/latest-notebooks/SM2_overheating_Atrea_2024_2025.ipynb) |
 | **ATREA: Summer 2024 vs 2025 Boxplots**<br/>Comparative distributions for `temp_ambient`, `temp_fresh`, `temp_indoor`; median labels just above the line. | [View](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_atrea_summer_2024_2025_comparative_boxplot_public_dataset.ipynb) | [Colab](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_atrea_summer_2024_2025_comparative_boxplot_public_dataset.ipynb) | [Download](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/releases/download/latest-notebooks/SM2_atrea_summer_2024_2025_comparative_boxplot_public_dataset.ipynb) |
@@ -41,7 +41,7 @@ Below are curated notebooks grouped by topic. Click **View** to see the code on 
 
 ## Corridors & garages (ThermoPro) + mixed comparisons & storytelling
 
-| Notebook (what it shows) | View | Colab | Download |
+| Notebook (what it shows) | View on GitHub | Run in Colab | Download .ipynb |
 |---|---|---|---|
 | **Corridor & Section Temperatures**<br/>Corridors (ThermoPro) hourly means & daily maxima; Atrea indoor vs ambient overlays. | [View](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_corridor_and_section_temperatures_public_dataset.ipynb) | [Colab](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_corridor_and_section_temperatures_public_dataset.ipynb) | [Download](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/releases/download/latest-notebooks/SM2_corridor_and_section_temperatures_public_dataset.ipynb) |
 | **Secondary: Corridors & Garages (Summer)**<br/>Corridor (NP) and garage (PP) temps; focus on 5NP and the five PP locations with most data. | [View](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_secondary_corridors_garages_summer.ipynb) | [Colab](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_secondary_corridors_garages_summer.ipynb) | [Download](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/releases/download/latest-notebooks/SM2_secondary_corridors_garages_summer.ipynb) |
