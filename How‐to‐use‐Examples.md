@@ -23,7 +23,7 @@ Below are curated notebooks grouped by topic. Click **View** to see the code on 
 
 ## Data demography
 
-| Notebook (what it shows) | View | Colab | Download |
+| Notebook (what it shows) | View | run in Colab | Download .ipynb |
 |---|---|---|---|
 | **Data Demography Template**<br/>Coverage by source/key/location, time spans, sampling density, basic distributions. | [View](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_data_demography_template.ipynb) | [Colab](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_data_demography_template.ipynb) | [Download](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/releases/download/latest-notebooks/SM2_data_demography_template.ipynb) |
 | **ThermoPro: Top Sensors Boxplots**<br/>Selects sensors with the most data; temperature distributions by location. | [View](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_ThermoPro_top_sensors_boxplots.ipynb) | [Colab](https://colab.research.google.com/github/Spolecenstvi-vlastniku-Smichov-Two/colab/blob/main/SM2_ThermoPro_top_sensors_boxplots.ipynb) | [Download](https://github.com/Spolecenstvi-vlastniku-Smichov-Two/colab/releases/download/latest-notebooks/SM2_ThermoPro_top_sensors_boxplots.ipynb) |
